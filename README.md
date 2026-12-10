@@ -144,7 +144,7 @@ This repository contains the following project resources:
 | `FoodDash.pbix` | Complete interactive Power BI report. |
 | Excel dataset | Source food delivery dataset. |
 | `images/` | Screenshots of all six dashboard pages. |
-| DAX Notes | Separate documentation containing DAX formulas used in the project. |
+| Calculated Measures and Columns.txt | DAX calculated measures and calculated columns |
 | `README.md` | Project overview and documentation. |
 
 ---
